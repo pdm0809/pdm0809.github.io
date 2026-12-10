@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배민 주소 도우미 설치 안내</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", sans-serif; margin: 0; padding: 20px; background: #f2f4f7; color: #222; line-height: 1.6; }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 8px 0 4px; }
+  .sub { color: #555; font-size: 14px; margin-bottom: 20px; }
+  a.btn { display: block; text-align: center; background: #1a73e8; color: #fff; font-weight: 700; font-size: 18px; padding: 16px; border-radius: 12px; text-decoration: none; margin: 16px 0 24px; }
+  ol { padding-left: 20px; }
+  li { margin-bottom: 12px; }
+  .card { background: #fff; border-radius: 12px; padding: 16px 18px; margin-bottom: 14px; }
+  .small { color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>배민 주소 도우미</h1>
+  <div class="sub">배민커넥트 라이더앱 화면에 뜨는 배달 목적지 주소를 읽어 비번앱으로 보내주는 앱입니다. 목적지 단지의 현관 비번을 위치 추적 없이 바로 볼 수 있게 합니다. 화면을 캡처하는 방식이 아니라 접근성 텍스트 읽기 방식이라 배민앱의 캡처 차단을 피합니다.</div>
+
+  <a class="btn" href="baemin-helper.apk" download>앱 다운로드 (APK, v8)</a>
+
+  <div class="card">
+    <b>처음 설치 순서</b>
+    <ol>
+      <li>위 버튼으로 파일을 받고, 다운로드된 파일을 눌러 설치합니다. "이 출처 허용"을 묻는 화면이 나오면 허용해 주세요.</li>
+      <li>설치가 끝나면 앱을 엽니다. 처음 열 때 <b>6자리 페어링 코드</b>가 크게 뜹니다. 코드를 복사해 두세요.</li>
+      <li>비번앱 설정에 복사한 페어링 코드를 입력합니다. 코드를 입력하면 내 폰의 주소만 가져오고, 다른 기사는 볼 수 없습니다.</li>
+      <li>설정 → 접근성 → 설치된 앱 → <b>배민 주소 도우미</b>를 켭니다. 처음 한 번만 켜 두면 됩니다.</li>
+      <li>폰을 껐다 켜도 앱이 알아서 다시 동작합니다. 따로 켤 필요가 없습니다.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <b>어떻게 동작하나요</b>
+    <ol>
+      <li>배차가 잡혀 라이더앱 화면에 목적지 주소가 뜨면, 도우미가 그 주소를 읽어 서버로 보냅니다.</li>
+      <li>같은 주소는 10분 안에 다시 보내지 않습니다.</li>
+      <li>인터넷이 안 될 때는 마지막 1건을 보관해 두었다가, 다음에 주소가 잡히거나 60초마다 다시 보냅니다.</li>
+      <li>비번앱에서 목적지 단지의 비번을 바로 확인할 수 있습니다.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <b>이미 쓰고 있는 분은 — 업데이트만 하면 됩니다</b>
+    <ol>
+      <li>지금 이 앱을 쓰고 있으면, 위 버튼으로 받아 설치할 때 <b>"업데이트"</b>라고 뜨는 게 정상입니다. 그대로 업데이트하면 끝입니다.</li>
+      <li>업데이트하면 <b>기존 페어링 코드와 접근성 켜 둔 것이 그대로 유지</b>됩니다. 지우고 새로 설치할 필요가 없습니다.</li>
+      <li>새 버전이 나오면 앱에서 새 버전이 있다고 알려 줍니다.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <b>주소 비번이 안 뜨면 — 확인 순서</b>
+    <ol>
+      <li>설정 → 접근성에서 <b>배민 주소 도우미</b>가 켜져 있는지 확인해 주세요. 꺼져 있으면 다시 켜면 됩니다.</li>
+      <li>비번앱 설정에 페어링 코드가 제대로 입력돼 있는지 확인해 주세요. 코드가 다르면 내 주소가 안 옵니다.</li>
+      <li>앱을 실수로 "강제 중지"했으면 앱을 다시 열어 주세요. 그래도 안 되면 접근성을 껐다가 다시 켜면 됩니다.</li>
+      <li>설치할 때 경고 화면이 뜨면 관리자에게 문의해 주세요.</li>
+    </ol>
+    <div class="small">문의는 관리자에게 해 주세요.</div>
+  </div>
+</div>
+</body>
+</html>

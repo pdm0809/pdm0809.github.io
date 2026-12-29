@@ -3,46 +3,100 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>S&B 기사 앱 설치</title>
+<title>S&B 기사 앱 설치 설명서</title>
 <style>
-body{font-family:-apple-system,'Malgun Gothic',sans-serif;background:#111;color:#eee;margin:0;padding:20px;line-height:1.6}
+body{font-family:-apple-system,'Malgun Gothic',sans-serif;background:#111;color:#eee;margin:0;padding:18px;line-height:1.65}
+.wrap{max-width:620px;margin:0 auto}
 h1{font-size:24px;text-align:center}
-.card{background:#1e1e1e;border-radius:14px;padding:20px;margin:18px 0}
+.card{background:#1e1e1e;border-radius:14px;padding:18px;margin:16px 0}
 .card h2{margin:0 0 8px;font-size:20px}
 .btn{display:block;text-align:center;background:#2ac1bc;color:#fff;font-weight:700;font-size:18px;padding:16px;border-radius:12px;text-decoration:none;margin:14px 0}
 .btn.alt{background:#ff9500;color:#000}
-ol{padding-left:22px;margin:8px 0}
-.note{color:#aaa;font-size:14px}
+ol{padding-left:22px;margin:8px 0} li{margin-bottom:10px}
+.note{color:#aaa;font-size:14px}.warn{color:#ffb84d}
+b{color:#fff}
 </style>
 </head>
 <body>
-<h1>S&B 기사 앱 설치</h1>
+<div class="wrap">
+<h1>S&B 기사 앱 설치 설명서</h1>
+<p class="note" style="text-align:center">비번앱과 헬퍼앱, 두 개를 순서대로 설치하고 연동하면 끝입니다.<br>처음 한 번만 설정하면 이후에는 자동으로 동작합니다.</p>
 
 <div class="card">
-<h2>1. 비번앱 (공동현관 비밀번호)</h2>
-<p>아파트·빌라 공동현관 비밀번호를 조회하는 앱입니다.</p>
-<a class="btn" href="https://pdm0809.github.io/ppapt-ulpt/">비번앱 열기·설치</a>
+<h2>1단계. 비번앱 설치 (공동현관 비밀번호 조회)</h2>
+<a class="btn" href="https://pdm0809.github.io/ppapt-ulpt/">비번앱 열기</a>
 <ol>
-<li>위 버튼을 눌러 비번앱을 엽니다.</li>
-<li>크롬 메뉴(⋮) → <b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 누릅니다.</li>
-<li>홈 화면에 생긴 아이콘으로 실행합니다.</li>
+<li>위 버튼을 눌러 비번앱을 엽니다. (크롬으로 여는 것을 권장합니다)</li>
+<li>크롬 오른쪽 위 메뉴(⋮) → <b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 누릅니다.</li>
+<li>홈 화면에 생긴 <b>비번앱 아이콘</b>으로 실행합니다. 주소창 없이 앱처럼 열리면 설치 완료입니다.</li>
 </ol>
-<p class="note">삼성 인터넷은 메뉴 → 현재 페이지 추가 → 홈 화면을 누르세요.</p>
+<p class="note">삼성 인터넷: 아래 메뉴(☰) → 현재 페이지 추가 → 홈 화면.<br>설치 메뉴가 안 보이면 그냥 즐겨찾기(북마크)해 두고 써도 됩니다.</p>
 </div>
 
 <div class="card">
-<h2>2. 헬퍼앱 (배달 도우미)</h2>
-<p>배달 중 목적지·비밀번호 확인을 돕는 앱입니다.</p>
+<h2>2단계. 헬퍼앱 설치 (목적지 주소 자동 연동)</h2>
+<p>헬퍼앱은 배민커넥트 라이더앱 화면의 목적지 주소를 읽어 비번앱으로 보내줍니다. 배차가 잡히면 비번앱에서 그 단지 현관 비번을 바로 볼 수 있습니다.</p>
 <a class="btn alt" href="baemin-helper-v8.apk" download>헬퍼앱 다운로드 (v8)</a>
 <ol>
 <li>위 버튼을 눌러 APK 파일을 받습니다.</li>
-<li>다운로드 완료 알림을 눌러 설치합니다.</li>
-<li>"알 수 없는 앱 설치" 허용을 묻는 창이 뜨면 <b>허용</b>을 누릅니다.</li>
-<li>설치가 끝나면 홈 화면 아이콘으로 실행합니다.</li>
+<li>다운로드 완료 알림을 누르거나, 파일 앱 → 다운로드 폴더에서 <b>baemin-helper-v8.apk</b>를 눌러 설치합니다.</li>
+<li><b>"이 출처의 앱 설치 허용"</b> 화면이 뜨면 허용을 켜고 뒤로 돌아와 설치를 계속합니다.<br>
+<span class="note">안 뜨고 설치가 막히면: 설정 → 애플리케이션 → 크롬(또는 파일 앱) → 알 수 없는 앱 설치 → 허용.</span></li>
+<li><b>Play 프로텍트 경고</b>("안전하지 않은 앱 차단됨" 등)가 뜨면 <b>세부정보 더보기 → 무시하고 설치</b>를 누릅니다. 스토어에 없는 자체 제작 앱이라 뜨는 경고입니다.</li>
+<li>설치가 끝나면 <b>열기</b>를 누릅니다.</li>
 </ol>
-<p class="note">이미 설치돼 있으면 덮어 설치하면 됩니다. 설정은 그대로 유지됩니다.</p>
+<p class="note">이미 설치돼 있으면 "업데이트"로 뜨는 게 정상입니다. 덮어 설치하면 페어링 코드와 설정이 그대로 유지됩니다.</p>
 </div>
 
-<p class="note" style="text-align:center">설치가 안 되면 관리자에게 문의하세요.</p>
+<div class="card">
+<h2>3단계. 연동하기 (페어링 코드)</h2>
+<ol>
+<li>헬퍼앱을 처음 열면 <b>6자리 페어링 코드</b>가 크게 뜹니다. 코드를 복사하거나 적어 둡니다.</li>
+<li>비번앱을 열고 <b>설정</b>에서 페어링 코드 입력란에 그 코드를 넣고 저장합니다.</li>
+<li>이 코드로 내 폰의 목적지만 내 비번앱에 옵니다. 다른 기사는 볼 수 없습니다.</li>
+</ol>
+<p class="warn">코드를 잃어버리면 헬퍼앱을 다시 열면 확인할 수 있습니다. 폰을 바꾸면 새 폰에서 새 코드를 받아 비번앱 설정을 바꿔 주세요.</p>
+</div>
+
+<div class="card">
+<h2>4단계. 접근성 켜기 (필수)</h2>
+<ol>
+<li>폰 <b>설정 → 접근성 → 설치된 앱</b>으로 갑니다.</li>
+<li><b>배민 주소 도우미</b>를 눌러 <b>사용</b>으로 켭니다. 권한 허용 창이 뜨면 허용합니다.</li>
+<li class="warn"><b>"제한된 설정"이라 켜지지 않으면:</b> 설정 → 애플리케이션 → 배민 주소 도우미 → 오른쪽 위 메뉴(⋮) → <b>제한된 설정 허용</b>을 누른 뒤, 다시 접근성에서 켭니다. (스토어 밖에서 설치한 앱은 이 절차가 한 번 필요합니다)</li>
+<li>켜진 뒤에는 폰을 껐다 켜도 알아서 다시 동작합니다. 따로 실행할 필요가 없습니다.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>5단계. 배터리 설정 (끊김 방지)</h2>
+<ol>
+<li>설정 → 애플리케이션 → <b>배민 주소 도우미</b> → 배터리 → <b>제한 없음</b>으로 바꿉니다.</li>
+<li>이걸 안 하면 폰이 앱을 잠재워 목적지가 안 넘어올 수 있습니다.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>잘 되는지 확인</h2>
+<ol>
+<li>배차가 잡혀 라이더앱에 목적지 주소가 뜨면, 비번앱을 열어 그 단지 비번이 보이는지 확인합니다.</li>
+<li>같은 주소는 10분 안에 다시 보내지 않습니다.</li>
+<li>인터넷이 끊겼을 때는 마지막 1건을 보관했다가 연결되면 다시 보냅니다.</li>
+</ol>
+</div>
+
+<div class="card">
+<h2>안 되면 이 순서로 확인</h2>
+<ol>
+<li>설정 → 접근성 → 설치된 앱에서 <b>배민 주소 도우미</b>가 켜져 있는지 확인. 꺼져 있으면 다시 켭니다.</li>
+<li>비번앱 설정의 페어링 코드가 헬퍼앱 코드와 같은지 확인.</li>
+<li>헬퍼앱 배터리가 "제한 없음"인지 확인 (5단계).</li>
+<li>앱을 "강제 중지"한 적이 있으면 헬퍼앱을 한 번 다시 엽니다. 그래도 안 되면 접근성을 껐다가 다시 켭니다.</li>
+<li>설치 자체가 막히면 2단계의 출처 허용과 Play 프로텍트 무시 설치를 다시 확인합니다.</li>
+</ol>
+<p class="note">그래도 안 되면 관리자에게 문의하세요.</p>
+</div>
+
+</div>
 </body>
 </html>
